@@ -12,7 +12,7 @@ export default function HomePage() {
   const { month, totalCO2, totalWater, totalSaved, items, goalPercent } = impactData;
 
   return (
-    <main className="max-w-[700px] mx-auto px-6 py-12 font-serif text-gray-900 leading-relaxed">
+    <main className="max-w-[700px] mx-auto px-7 py-12 font-serif text-gray-900 leading-relaxed">
       {/* Image placeholder */}
       <div className="mb-8">
         <div className="w-full h-48 bg-gradient-to-br from-emerald-100 to-teal-200 rounded-lg flex items-center justify-center text-gray-500 text-sm italic">
